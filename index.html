@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 3학년 2반 우리들의 비밀 기지 🌟</title> 
+    
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* CSS 시작 */
+        :root {
+            --primary-color: #FFB3C6; /* 베이비 핑크 */
+            --secondary-color: #B3E0FF; /* 스카이 블루 */
+            --accent-color: #FFE6AA; /* 레몬 옐로 */
+            --text-color: #4A4A4A;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Gowun Batang', sans-serif;
+            background-color: var(--secondary-color);
+            margin: 0;
+            padding: 20px;
+            color: var(--text-color);
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            border: 5px solid var(--primary-color);
+        }
+
+        /* 헤더 스타일 */
+        header h1 {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            text-shadow: 2px 2px var(--accent-color);
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+
+        /* 메뉴 버튼 스타일 */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .menu-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 10px;
+            background-color: var(--accent-color);
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, background-color 0.2s;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: bold;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            background-color: #FFCD6E;
+        }
+
+        .menu-item i {
+            font-size: 3em;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        /* 공지 섹션 스타일 */
+        .notice-section {
+            background-color: #E6F7FF;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: left;
+        }
+        .notice-section h2 {
+            color: #5AA9E6;
+            border-bottom: 2px dashed #B3E0FF;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        .notice-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .notice-section li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #CCCCCC;
+        }
+
+        /* 모바일 최적화 (반응형) */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 20px 15px;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+            .menu-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        /* CSS 끝 */
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌈 3학년 2반 친구들, 환영해! 💖</h1>
+            <p>우리들의 비밀 기지, 여기서 모든 정보를 확인해 봐!</p>
+        </header>
+
+        <section class="menu-grid">
+            <a href="#" class="menu-item">
+                <i class="fas fa-bullhorn"></i>
+                <span>💌 오늘의 쪽지</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-clock"></i>
+                <span>⏰ 우리들의 시간표</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-camera-retro"></i>
+                <span>📸 찰칵! 추억 갤러리</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-box-open"></i>
+                <span>📚 보물 상자 (자료)</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-question-circle"></i>
+                <span>❓ 궁금증 해결소</span>
+            </a>
+            <a href="#" class="menu-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>👩‍🏫 선생님 소개</span>
+            </a>
+        </section>
+
+        <section class="notice-section">
+            <h2>✨ 긴급 공지 / 이번 주 미션 ✨</h2>
+            <ul>
+                <li>⭐ 10/2(목) 현장체험학습 관련 안내문 확인 부탁드립니다.</li>
+                <li>📝 **이번 주 미션:** 수학 익힘책 20~25쪽 꼭 풀어오기!</li>
+                <li>🎉 다음 주 월요일은 생일 파티 준비물이 있어요!</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p style="margin-top: 30px; font-size: 0.9em; color: #999;">© 3학년 2반. 모든 학생들과 선생님이 함께 만드는 공간.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
